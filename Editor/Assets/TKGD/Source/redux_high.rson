@@ -58,7 +58,7 @@
             }
         },
     },
-    AlienAdjustments: {
+    AlienAnimAdjustments: {
         // Since the player is scaled up, we need to scale up some of the beasties.
         // TODO
         // - Choice of modes for these
@@ -79,22 +79,23 @@
             AddVertOffset: 0,
         },
         "Marine": {
-            ScaleWidth: 140,
-            ScaleHeight: 160,
-            AddVertOffset: -80,
-            AddAuxYOffset: -10
+            ScaleWidth: 125,
+            ScaleHeight: 150,
+            AddVertOffset: -32,
+            ScaleAuxYOffset: 150,
         }
     },
-//    ObjectAdjustments {
-//        "GlareLights2": [
-//            {
-//                // Marine Headlight
-//                Frames:[6, 7, 8, 9, 10, 11, 12, 13], // Bitmask?
-//                ScaleWidth: 140,
-//                ScaleHeight: 180
-//            }
-//        ]
-//    },
+    ObjectAnimAdjustments: {
+        "GlareLights2": [
+            {
+                // Marine Headlight
+                Cycle: "Default",
+                Frames: [6, 7, 8, 9, 10, 11, 12, 13],
+                ScaleWidth: 125,
+                ScaleHeight: 150
+            }
+        ]
+    },
     WeaponAdjustments: {
         "RocketLauncher": {
             SpawnOffset: [10, -10],  // Shift to the right and down slightly
