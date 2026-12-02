@@ -81,7 +81,7 @@
         "Marine": {
             ScaleWidth: 125,
             ScaleHeight: 150,
-            AddVertOffset: -32,
+            AddVertOffset: 0,
             ScaleAuxYOffset: 150,
         }
     },
