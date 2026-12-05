@@ -1,8 +1,8 @@
 {
     Header: {
         DataType: "Game",
-        Requires: "1.2",
-        Version: "1.0",
+        Requires: "1.5",
+        Version: "1.1",
         Description: "AB3DII-TKG Redux:\n"
                      "OCD Special Edition."
     },
@@ -10,6 +10,13 @@
     Import: {
         // Definitions become acessible as Import->LinkDefs->...
         LinkDefs: "common/linkdefs.rson",
+    },
+    DefaultGlobals: {
+        "Player.StandHeight": 68,
+        "Player.CrouchHeight": 32,
+        "Physics.BaseGravityAcceleration": 64,
+        "Physics.BaseAirResistance": 4,
+        "Physics.BaseWaterResistance": 13,
     },
     DefaultInventoryLimits: {
         // When starting a new game, these are the maximum carry limits for each class of collectable.
@@ -50,6 +57,44 @@
                 }
             }
         },
+    },
+    AlienAnimAdjustments: {
+        // Since the player is scaled up, we need to scale up some of the beasties.
+        // TODO
+        // - Choice of modes for these
+        // - Add, Scale, Set
+        "BasicGuard": {
+            ScaleWidth: 125,
+            ScaleHeight: 125,
+            AddVertOffset: 0,
+        },
+        "PlasmaGuard": {
+            ScaleWidth: 125,
+            ScaleHeight: 125,
+            AddVertOffset: 0,
+        },
+        "ShotgunGuard": {
+            ScaleWidth: 150,
+            ScaleHeight: 150,
+            AddVertOffset: 0,
+        },
+        "Marine": {
+            ScaleWidth: 125,
+            ScaleHeight: 150,
+            AddVertOffset: 0,
+            ScaleAuxYOffset: 150,
+        }
+    },
+    ObjectAnimAdjustments: {
+        "GlareLights2": [
+            {
+                // Marine Headlight
+                Cycle: "Default",
+                Frames: [6, 7, 8, 9, 10, 11, 12, 13],
+                ScaleWidth: 125,
+                ScaleHeight: 150
+            }
+        ]
     },
     WeaponAdjustments: {
         "RocketLauncher": {
