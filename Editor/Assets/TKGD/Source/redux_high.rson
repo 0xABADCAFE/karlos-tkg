@@ -37,6 +37,11 @@
             "Backpack": 1,
         },
     },
+    DefaultBackdrop: {
+        Width: 648,    // Image width
+        HorizFOV: 80,  // Horizontal Field Of View
+        Parabola: 15   // Vertical parabolic displacement (percent)
+    },
     SpecialAmmoBonuses: {
         // Reward definitions for collecting each type of special ammo.
         "Bandolier": {
@@ -60,29 +65,41 @@
     },
     AlienAnimAdjustments: {
         // Since the player is scaled up, we need to scale up some of the beasties.
-        // TODO
-        // - Choice of modes for these
         // - Add, Scale, Set
         "BasicGuard": {
             ScaleWidth: 125,
             ScaleHeight: 125,
-            AddVertOffset: 0,
+            ScaleAuxXOffset: 125,
+            ScaleAuxYOffset: 125,
+            ScaleBulletXOffset: 125,
         },
         "PlasmaGuard": {
             ScaleWidth: 125,
             ScaleHeight: 125,
-            AddVertOffset: 0,
+            ScaleAuxXOffset: 125,
+            ScaleAuxYOffset: 125,
+            ScaleBulletXOffset: 125,
         },
         "ShotgunGuard": {
             ScaleWidth: 150,
             ScaleHeight: 150,
-            AddVertOffset: 0,
+            ScaleAuxXOffset: 150,
+            ScaleAuxYOffset: 150,
         },
         "Marine": {
             ScaleWidth: 125,
-            ScaleHeight: 150,
-            AddVertOffset: 0,
-            ScaleAuxYOffset: 150,
+            ScaleHeight: 140,
+            ScaleAuxYOffset: 140,
+        },
+        "Insectoid": {
+            ScaleWidth: 110,
+            ScaleHeight: 110,
+        },
+        "Defender": {
+            ScaleWidth: 125,
+            ScaleHeight: 125,
+            ScaleAuxXOffset: 125,
+            ScaleAuxYOffset: 125,
         }
     },
     ObjectAnimAdjustments: {
